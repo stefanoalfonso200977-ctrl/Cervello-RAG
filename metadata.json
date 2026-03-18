@@ -1,0 +1,5 @@
+{
+  "name": "Document Q&A RAG",
+  "description": "Un'applicazione web che permette di caricare un PDF e fare domande sul suo contenuto, sostituendo un flusso RAG Python con l'API Gemini nativa.",
+  "requestFramePermissions": []
+}
